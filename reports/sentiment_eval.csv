@@ -1,0 +1,13 @@
+model,language,n,accuracy,negative_F1,negative_precision,negative_recall
+VADER (English lexicon),all,27631,0.88,0.487,0.409,0.603
+VADER (English lexicon),english,26728,0.896,0.494,0.432,0.578
+VADER (English lexicon),hinglish,728,0.46,0.484,0.342,0.825
+VADER (English lexicon),devanagari,175,0.229,0.301,0.179,0.935
+TF-IDF + LogReg,all,27631,0.945,0.697,0.729,0.668
+TF-IDF + LogReg,english,26728,0.95,0.693,0.75,0.644
+TF-IDF + LogReg,hinglish,728,0.784,0.72,0.598,0.906
+TF-IDF + LogReg,devanagari,175,0.92,0.774,0.774,0.774
+Embeddings + LogReg,all,27631,0.936,0.667,0.65,0.684
+Embeddings + LogReg,english,26728,0.945,0.676,0.695,0.658
+Embeddings + LogReg,hinglish,728,0.654,0.62,0.467,0.924
+Embeddings + LogReg,devanagari,175,0.737,0.558,0.397,0.935

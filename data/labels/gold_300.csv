@@ -1,0 +1,301 @@
+reviewId,app,score,lang,content,labels
+e2ebb5e7-8a73-40ba-96dc-2003bded8f14,BHIM,1,english,worst app reference amount is not credited,cashback_rewards
+bb7e1294-4fb4-4c95-b817-58a702aaa3e9,BHIM,1,english,When I by mistake cancelled auto read otp it blocked my app from unable to using it. After 3 months im retrying and it says autoreading otp for ever nd can't see messages. Why the hell can't I type otp what the hell is wrong with the creators,login_kyc_account;app_bugs_performance
+381d39f6-d0fe-44cc-9cfc-b564b6f76692,BHIM,1,english,"100 times same message ""we are unable to onboard you this time"". Something wrong with updated version",login_kyc_account;app_bugs_performance
+af2fefcd-89ae-45e7-aea9-5d65cdf1e4a1,BHIM,1,english,it's to disturbing app,
+485dc883-f735-4f3d-9d6e-1034d5b2e228,BHIM,2,english,"now the big problem i am facing that when i want to see my balance this action direct coming back in home page,after 10 time trying 1 time it show the balance,other this action go directly at home page and balance not show.2nd problem account switch,for switch account option will dissappear all the time(i have add 2 more account in my app)option will dissappear.this is too much irritating.3rd problem is that after pay by qr code,details page not showing,this will go directly at home page.",app_bugs_performance
+c5bbc5a4-a9e1-4b6f-979f-54ea208b699a,BHIM,1,english,I tried to use bhim app from Malaysia but did not receive any otp during the first login itself. already contacted support also no response. unresponsive app. upi works fine on paytm.,login_kyc_account;customer_support
+3e9889fb-0dee-4d76-b655-a3e086891fc1,BHIM,1,english,very very slow app,app_bugs_performance
+162eb7c7-2698-451b-83ce-23021d8d25fd,BHIM,1,english,worst application for upi payment always amount debited and showing transaction failed. sometimes they refunded but sometime not refunded after many complaints,payment_failed;refund
+770016bf-3bf5-4482-af3e-5943bd0dcbef,BHIM,1,english,we are unable to onboard at this time & many times,login_kyc_account
+661feb10-b32b-4a25-becb-175b8283a939,BHIM,2,english,"Bring new update because my phone Poco F1 saying this bhim v4.0.24 is coming with virus so, I removed it so, bring new update with antivirus",app_bugs_performance
+54696b1b-730a-4bf7-bbd5-8509d375f6f3,BHIM,2,english,not able to share screenshot after update,app_bugs_performance
+3bd2ce50-0819-44cb-90bc-2ca9b5c4bcdc,BHIM,1,english,'We are unable to onboard you at this time. Please try later' - This pop up is showing each and every time from the last 1 year whenever I am trying to install and login the app on my registered phone number. No OTP is coming. I have tried 1000s of time to uninstall and again install the app but no difference is observed. Please solve my issue.,login_kyc_account
+d0568361-c137-4351-8f09-1274798f1388,BHIM,1,english,"worst app, repeatedly ask me to enter correct pin",login_kyc_account
+a19c5355-6c56-4c2f-9786-1e28319cc4f7,BHIM,1,english,"Worst experience ever! Payments fail 50% of the time due to server issues, while other UPI apps work just fine simultaneously.",payment_failed
+9b1fb3d3-4d72-4f87-928f-3c43dc076927,BHIM,2,english,"smooth and good app but I have to change 5* to 2*. the reason is, I have to travel frequently and as a safety for different wifi, I have to use vpn. and bhim app doesn't allow me to use or register new mobile due to vpn. there are different apps and banks payment system around the world. none of them restrict you using app if using vpn.",login_kyc_account
+264d8dd9-e35e-4884-88f3-5b662b911198,BHIM,1,english,Please give some a quick scanner widget because the app is too much slow on opening time,app_bugs_performance
+8ebf8b7a-2175-4914-b06a-068f20ba7be8,BHIM,1,english,checking balance is a big task whereas setting is hidden. unable to generate & share payment receipt most of the time. slow processing.,app_bugs_performance
+75948bad-11b2-490f-a93f-68c03e9b6f66,BHIM,1,english,recent updated failing to verify the phone no repeatadely,login_kyc_account;app_bugs_performance
+4647c6e8-7408-4425-8240-072fabf15023,BHIM,1,english,They are not giving any cashback fake promotion 😡,cashback_rewards
+4124c96b-f199-42d2-8829-1830793dd0f9,BHIM,1,english,very slow app,app_bugs_performance
+c622e7ae-d565-43c3-b4f0-1a5f6fbcb76c,BHIM,1,english,"Can't open the app, while rvnc installed its a remote desktop app for my pc and you blocked. pathetic development of the app.",app_bugs_performance
+8e2046a8-4645-43f9-8a99-72f32e03ad33,BHIM,1,english,MAJOR ISSUE HALF SCREEN BLANK,app_bugs_performance
+d0d09ed8-5d9e-4f41-9098-64928a56d1af,BHIM,1,english,it stopped the showing of transaction.it doesn't update history. it doesn't show any notification,app_bugs_performance
+ea922481-e99e-4d50-bdad-57bc3f466b1e,BHIM,1,english,not properly work,app_bugs_performance
+e6f7b490-60da-4ef3-99de-4ce12be381b2,BHIM,1,english,"always crashed, and no offer or cashback provide showing when did the transaction no offers",app_bugs_performance;cashback_rewards
+adc51725-b7f8-4d3a-8604-a757b5b2e2ec,BHIM,1,hinglish,BHAI COUPAN K NAAM PR MAT AAO FAKE HAI CASHBACK NAHI AATA INKA,cashback_rewards
+d2b8c010-cbdf-4ebf-b15b-4a28b50c7483,BHIM,1,english,"Violation of privacy, it requires message access, so if we give permission then every message and otp are able to be accessed by the owner, As it didn't give the keyboard to write OTP",login_kyc_account
+670c83ce-dc3b-460d-9a82-e788946bc186,BHIM,1,english,this app hangs a lot,app_bugs_performance
+8a9bfb20-2971-4d5b-9054-4c1f01f0c839,BHIM,1,english,Don't use this application fake offers running in this application don't trust,cashback_rewards
+800917ee-5863-4a3d-8d61-62ed5fb68001,BHIM,1,english,not working not able to register. helpdesk is sarkari no one picks up phone. Received that my phone is not compatible. using oneplus 11 5g. is this not compatible?,login_kyc_account;customer_support
+53a53603-1e41-452a-b77a-59cc77447e38,BHIM,1,english,auto reading otp problem. I can't type otp manually.,login_kyc_account
+a1f220f3-3d9a-4c98-a3a2-ccf9918787f3,BHIM,1,english,"OTP isn’t being fetched automatically, and there’s no option to enter it manually. After verification, the app still won’t open—the “Unlock with device lock” option appears but doesn’t work. Please fix these issues.",login_kyc_account;app_bugs_performance
+7e49be86-5ac0-445c-8f73-1e0cb8845d34,BHIM,2,english,not getting back login with OTP,login_kyc_account
+306787e9-c88c-4cbb-b104-e50ceba2a916,BHIM,1,english,worst app no money rewarded to me when I referred to my friend,cashback_rewards
+e5d802ce-f3fc-4dfe-abd6-b869006346d5,BHIM,1,english,bad experience..... payment not processed and money got stucked,payment_failed
+25f0cf3b-9d2b-4715-9dfa-876cf18f93f0,BHIM,2,devanagari,"सर,2 दिन से एप में बेलेन्स चेक के लिए पिन एंटर करने की पोज़िशन नही आ रही है और ipo अप्रूव करने पर भी नही हो रहा है। x पर भी मेसेज ओर स्क्रीन शॉट पोस्ट किया है मगर प्रॉब्लम सॉल्व नही हुआ है।",app_bugs_performance
+4779e002-e5f5-4763-9f2b-3f7bb5028cf2,BHIM,1,english,i purchased a new phone and after installing bhim upi i can't login ...i searched for this on you tube and came across that this app bhim upi is causing trouble in login to many of the personal,login_kyc_account
+136264b3-85ff-4b4a-8c13-802a170962ea,BHIM,1,english,"Scanner is not working since a long time now, what is this!",app_bugs_performance
+be809e19-16bf-42a2-aabe-1d452570a726,BHIM,2,english,CLEARLY LACKS THE QUINTESSENTIAL ASPECTS ‼️‼️,
+e6de84db-4ca9-4c7d-90b8-82c398958c1f,BHIM,2,english,Slow and Not working on Oppo K 13x . all permissions given but says necessary permission not available,app_bugs_performance
+8e96559f-8e04-4fbc-97e2-037dbf9716cb,BHIM,2,english,only financial app in the world which doesn't work with VPN . What a bunch of jokers,app_bugs_performance
+b6a244d4-2bb4-4146-824d-525c0d7a19be,BHIM,1,english,not refer money not received,cashback_rewards
+c34b14a1-fb7f-4a44-ae35-525b9aed790d,BHIM,1,english,login problem please help line nambar,login_kyc_account;customer_support
+61935553-3161-4e3e-b767-490d53f1cbff,BHIM,2,english,Share screenshot not working,app_bugs_performance
+bbe43686-242f-4cb6-a577-392b2b2ba00c,BHIM,1,english,working slow day by day.,app_bugs_performance
+f2e0209b-a3c8-4526-82b7-95b4d575aa8e,BHIM,1,english,"when I trying to login, OTP not able to autoread, however all permissions granted. kindly fix this issue",login_kyc_account
+242e2ed2-600c-4fe0-846e-4564ca9616cb,BHIM,1,english,"BHIM UPI is the slowest, worst, and most terrible app—regardless of whether it is run by the Government of India or anyone else; it should be shut down immediately. I would suggest using Google Pay—which is excellent—or other payment options like Paytm, but do not use BHIM. It causes a lot of trouble and leads to mental harassment; it is a truly awful application, and I urge everyone not to use it.",app_bugs_performance
+c321be21-8e0f-493c-be1a-390b1b1156ea,BHIM,2,english,"why auto reading system of app can not read my otp, that's why I am unable to log in",login_kyc_account
+71bd708a-4e41-4ad4-b030-b222401a0a36,BHIM,1,english,UPI Recharge Amount Debited but Recharge Pending,payment_failed
+38e5adde-2f04-42b8-b256-40b4ab2758ed,BHIM,1,english,Still there are 3 problems till now : 1st can't desable fingerprint unlocking ; 2nd can't change my default bank account & 3rd Bhim upi app's upper menu touch not working hence can't change default AC.,app_bugs_performance
+60f35c28-a1a8-49c5-a57b-a5786f2f7e38,BHIM,1,english,Worst ever app with no appropriate assistance from the support team.,customer_support
+1dc10fef-df8d-4ae3-951c-d39e0efd17de,BHIM,1,english,"complaint raise when payment is done, but how payment is done. Hire someone who knowledge of payment app.",customer_support
+a31c0529-e4a0-42bd-9e41-3c923ecc1aea,BHIM,1,english,very slow and take time to open. it's not like gpay. need to work for faster opening and all.,app_bugs_performance
+ceb55ffe-1de3-4645-b42c-a773e8cc0787,BHIM,1,english,we are unable to onboard you this time. try again later. same message everytime can not able to register on the BHIM app.,login_kyc_account
+c5c515b4-8bf8-4d68-9d3f-013c2a084313,BHIM,1,english,Its very slow and fake cashback offers. after using it won't credit any cashback amount.,app_bugs_performance;cashback_rewards
+04335d82-ab50-4d5c-978d-450f156c312f,BHIM,1,english,lagging very much. unable to share screenshot of my payment,app_bugs_performance
+599ec60d-f7cc-41b0-b4da-b383b925b471,BHIM,1,english,i gave one star because I am facing an SMS sent error while in the registration process. The most difficult thing is that it doesn't give me the reason for the error. i have uninstalled it many times and clear historical data storage. no solution since last 15 Days 2nd December comment dear team it was done two times as suggested by you in get in touch but no solution provided,login_kyc_account
+32a5c94e-4b8a-45ef-8b9f-a075078440dc,BHIM,1,english,"Worst app , You can't open app id you have any another remote supprt app, like Any desk, Teamviwer. You have to forcefully remove those app to use these app, unlike other apps it wont allow to use, until you remove those app",app_bugs_performance
+0c6ad786-690f-4935-ae36-408912d365f8,BHIM,1,english,"Facing recurring issue in setting up the app. It always says cannot on board you at this time. any solution for this ? Already tried reinstalling, clearing cache and data.",login_kyc_account
+1246d1d3-ccb0-4aaf-9717-6a9bd95db522,BHIM,1,english,we were able to login to my account after a verified otp. upi lite amount also locked,login_kyc_account
+88a01c0b-f9af-4be5-b281-2f8806a75577,BHIM,1,english,"3 days ago, I automatically got logged out and since then I am trying to login but every time it is being shown that - We are unable to onboard you at this time.",login_kyc_account
+07efca91-70cd-4d11-9f6d-f4e59b442af5,BHIM,1,english,app can't open,app_bugs_performance
+01a90369-d7f5-4b19-9990-e9b9e2a5c117,BHIM,1,english,Bhim app is not opening throwing message like this app has a bug so not opening.,app_bugs_performance
+4efd206e-35c9-474e-b3fe-f248c3c84015,BHIM,1,english,fake app ...no cash back ..fake offers ...don't get 50 cash back...it is recommended not to install this app .fraud app,cashback_rewards;fraud_scam
+52020046-b022-4bbf-a822-082cee9f996e,BHIM,1,english,"Bad Experience in Android I tried to register but every time I got ""We are unable to onboard you at time time try again later"" really disappointed.",login_kyc_account
+48e60f9c-31f4-4eaa-8b0a-655eb7182620,BHIM,1,english,I'm facing issue in filling login OTP & auto reading otp is also not working... please help me out,login_kyc_account
+cbaf4da4-ade8-452c-a6cb-05e18bc57048,BHIM,1,english,"This app is very slow and when I try to pay, it gets pending. I have a very bad experience with this.",app_bugs_performance;payment_failed
+ce120340-fd34-4f5c-9f80-22f324b75ef0,BHIM,2,english,my on boarding process has been blocked so want help from your side to start my on boarding process,login_kyc_account
+7718d023-55ba-4abc-bdd6-345936f5c0ed,BHIM,1,english,The mobile number is not verified and it is telling me only on mobile data with the same number .,login_kyc_account
+d8ce26f6-4339-42f7-a185-3f5b0c93ae1a,BHIM,1,english,"it used to work, but now upi lite not working. lite payment and top up giving error. I am sending email for 3 days and but getting generic response.",payment_failed;customer_support
+2f16a19c-5046-4609-944d-0e4f381d2666,BHIM,1,english,first I thought why everyone telling bad about the app. After installing i realised the worstness of the app. all of them are keep on mentioning the issue but hasn't been resolved. I have given permission for auto reading sms but nothing helping. Kindly update the app glitch or remove the app from play store.,login_kyc_account;app_bugs_performance
+c19b0ae4-0c8a-4ce2-a07f-56fa82ec4d82,BHIM,1,hinglish,send money offer sent mony kiya par active nahi hota mere account me plse fixx problem.,cashback_rewards
+57c9c2cc-1d3b-4cc5-9313-1e53a4a5285a,BHIM,1,english,The share screen shot is keep on loading and I'm not able to share it with people. Can you fix this issue asap. Thanks,app_bugs_performance
+04f18c96-fd72-4e4b-9d23-e69b99e17e4f,BHIM,1,english,"Registration into this app in a new device is near impossible. after multiple failed attempts they block you for 24hrs.These failed attempts are system glitches going on and on.sometime network issue, sometime sms.",login_kyc_account
+c7e3b9b9-dc60-4797-af51-90bc1149f957,BHIM,1,english,Why does it Have AMERICAN SPYING TRACKER ?? Firstly i dont remember ever signing up. secondly the process to remove the account is impossible. very bad experience. highly disappointed with app. i was thinking of switching from phonepe to this app. but this app is pathetic and unusable.,login_kyc_account
+027e9bf4-a8e5-49ba-9136-25d655630e5e,Google Pay,1,english,very slow on swiggy the app is not even able to start the payment and it crashes randomly despite using the latest version,app_bugs_performance
+bd869b67-e39b-49f1-9ba8-f550357f2248,Google Pay,1,english,Always in glitch and never works properly my payment was stuck from 2 days there are no response,app_bugs_performance;payment_failed;customer_support
+1976dc0a-2338-4171-bd37-064f68473868,Google Pay,1,english,"This Google Pay app is a very bad app, I am fed up with it and will delete it in a few days, there is no money reward, no payment.",cashback_rewards
+e6067835-7467-4018-8988-64d36e74c06e,Google Pay,1,hinglish,ap mujhe kbhi bhi 10 20 rupees nhi deteho,cashback_rewards
+3dbe8b01-844f-427c-87b1-e896d7c4d200,Google Pay,1,english,Balance check is not working,app_bugs_performance
+a8eddfd4-cbc2-4bfc-9e79-2f6d32434662,Google Pay,2,english,not user friendly 👎,
+8e6e867e-d9aa-498b-99e0-4fed299c0486,Google Pay,1,hinglish,reward aaya tha 1to30 rupya cashback on recharge but nahi mila not working,cashback_rewards
+9e646a15-7eba-4768-8e73-39caa452b3cb,Google Pay,1,english,This time Gpay transaction takes a long hours to reflect the money....why?,payment_failed
+39836023-6736-4db1-b0d1-f83abc28528e,Google Pay,1,english,very good 😊,
+9209bb1b-2654-4b0f-9213-788341c4153e,Google Pay,1,english,balance enquiry update very slow,app_bugs_performance
+4a3d8216-e5b8-46e5-939c-ef0fef359050,Google Pay,2,english,you are not supported customer 😡,customer_support
+2bbba291-1ac2-4a07-af21-9d6eee251353,Google Pay,1,english,froud karte h ye log,fraud_scam
+d7fe3ce3-b022-4110-a1dc-fbb5aeeb35ae,Google Pay,1,english,Very very difficult app to start. 24 hrs. wait every time. Horrible experience with no easy way out.,login_kyc_account
+ecb7ccad-6853-4efe-92ab-b0ac22bcf498,Google Pay,2,english,its such good app,
+c8256df1-ebb8-4bf6-a42c-f742c201f773,Google Pay,1,english,"Good app, payment is fast and easy. Very useful for daily UPI payments.",
+a9ef5fac-cff7-4d27-916c-df4ae193b26b,Google Pay,2,english,"With every latest update, the splash screen loading is getting slower and slower. now it takes 5-6 secs just to load the splash screen. And now no more cash rewards (scratch card) being given anymore. [22-Nov-26] Even with latest update, app loads slowly. it's faster to do cash transaction then rely on this app. pls address slow loading issue.",app_bugs_performance;cashback_rewards
+7ff95552-2602-4cc8-921c-1b6f7808d786,Google Pay,1,english,I don't like,
+bab3d04d-0134-4bc9-b3a0-3995824322a7,Google Pay,2,english,best experious optional,
+954b91ed-ea39-4702-b7f9-d0ea49409bfc,Google Pay,1,english,payment pressing was very bad 😔,payment_failed
+6a61977f-5318-4d8e-9185-f235a7152de9,Google Pay,1,english,like earlier you are not providing any rewards just giving useless coupons which is not usable to a common man,cashback_rewards
+a6b768ce-5e1e-40a0-933d-54a9d44be685,Google Pay,1,english,"Payment failed, money not debited Indian Bank did not allowed this payment. I am face this problem 20 days😭 please check and fix the solution.",payment_failed
+8ce6a885-5e12-4867-9718-e0668586f9bf,Google Pay,1,english,"Downloaded it, went to open it and it only offers India or Singapore for the countries of payments! Uninstalled immediately.",
+9f3378fb-4def-4792-864d-b4098d64d8ec,Google Pay,1,english,"I can't get cash at all, I'm getting charged.",charges_autopay_ads
+756c00a0-397b-45e1-a225-a2f9adee22dd,Google Pay,1,english,very very useless apps,
+eb344e93-77e6-4289-afa4-88b57e6cc285,Google Pay,1,english,very bed sarve,
+b5751293-0796-447a-808a-743e825b28cc,Google Pay,2,english,no more attractive offers,cashback_rewards
+6b53fa00-b0ee-4a10-9913-71c0ec839ca3,Google Pay,1,english,very poor app my mobile not wroking gpay scanner,app_bugs_performance
+8e1541c4-e0ca-42a4-82b4-a7bbf647c739,Google Pay,1,english,I am unable to use gpay account entering pin while making payment please help me to secure and protect my gpay account,login_kyc_account
+66403b00-e750-4a44-8c6f-8b82898da219,Google Pay,1,english,not send my money,payment_failed
+071885e5-3b36-40d7-88a7-19bb86537f64,Google Pay,1,english,regular bank related problem interrupt services,payment_failed
+5aa3a053-682f-407a-a51b-078f633e6001,Google Pay,1,english,Changed shipping address without my permission. NEVER EVER EVER EVER EVER do this. Bad Google. Bad Dog. NEVER EVER change ANYTHING without a confirmation dialog. This alone will leave you a permanent 1-star. Nothing you will EVER do after this will increase this review.,
+1dfa502e-8905-47d2-895c-8221f2c6bfe1,Google Pay,1,hinglish,gogl pay srvis bad h pese transfer Kiya mere acount se kat pese costumer ke acount me nahi pahucha koi help nhi na costumer sport h koi dawnlod mat kro bad me pashtaoge bank ap us kro thard parti app ka koi bhrosha nai bheem dawlod kar lo phon pay googl pay dono frod h,payment_failed;customer_support;fraud_scam
+1e191265-171e-4109-85f8-4f0c710f8bdd,Google Pay,1,english,cash reward weak,cashback_rewards
+70226cfa-e54f-46f2-89dd-a0968604ed5c,Google Pay,1,english,scam fake vouchers no rewards,cashback_rewards;fraud_scam
+946970c8-a338-4598-82f0-f026b7e75e61,Google Pay,1,english,"app is good. but the customer support is the most third class, all time worst.... please Google do it something urgently . or your support team will destroy gpay",customer_support
+0f72c916-7452-4206-83ae-238cb6ddce37,Google Pay,1,english,interface not good,
+f75b02f3-eb5f-4b73-b9a1-fe2f12ac6dc5,Google Pay,2,english,because this aap give very less chash back,cashback_rewards
+8f39ba13-905a-40b8-b07c-e6e37b215623,Google Pay,1,english,"Why does Google Pay ask for my location when I am using the app? Google Pay is a payment application, not a taxi service like Uber or Rapido or a delivery app that needs to track locations for picking up and dropping off products. Please explain why my location is required for making digital payments. Is this really necessary for using Google Pay? I have noticed a sudden increase in bank-related advertisements since I started using Google Pay. This raises concerns about the privacy and security",
+5ad1a255-5d63-4864-b261-74b1c09d6657,Google Pay,1,english,nil service bad,
+c7d928e2-7fa1-4a55-a7d0-747cbf7a1264,Google Pay,2,english,no cashback. only online coupons,cashback_rewards
+2e452cf8-ce37-4e4c-9baf-39974f52abe6,Google Pay,1,english,bank account not activated,login_kyc_account
+5c842d43-0822-484c-ad93-8e2618e33ead,Google Pay,1,english,simple but not profitable,
+8ca617e7-7d74-4c79-bc93-10fa91068b5b,Google Pay,1,hinglish,ok okk hai gpay,
+3e5ae536-3875-49f8-9b5e-e460983c939a,Google Pay,1,english,non usable coupon is provided,cashback_rewards
+4f8f253b-0080-4553-aa89-69d44ed9771e,Google Pay,1,english,It's a very bad app it's a very difficult app that doesn't open,app_bugs_performance
+abe4bace-3952-4157-b249-3ef9c5a7e23b,Google Pay,2,english,amount cut bad,payment_failed
+788d3837-ccb3-4a8e-b65b-b2bc042911bb,Google Pay,2,english,this is so use full,
+0d903aa7-3828-4ce7-852e-64d5dccee077,Google Pay,1,hinglish,very bad extra charge leta hai. rechage pr,charges_autopay_ads
+8de6bca4-05f2-4b0b-9486-becaf483310c,Google Pay,1,english,worst cashback selection no use,cashback_rewards
+1f27f785-6060-4ece-b676-05be217003a7,Google Pay,1,english,i cannot update my google pay please explain,app_bugs_performance
+f320ce66-b1d4-4119-af8e-e88492a2c389,Google Pay,1,english,my payment issue s,payment_failed
+3d231908-9e42-4a25-a88d-16d8b4968c72,Google Pay,1,english,very Bad 😞,
+a9c89c05-b8e1-42b8-8c4f-b3e780a4878a,Google Pay,1,english,very slow and unsecured,app_bugs_performance
+d91006ad-0ad6-4c6c-b3dd-511b53506f96,Google Pay,1,english,There is no reward for making this GPay payment. There are a lot of rewards for making payments through Nav UPI.,cashback_rewards
+e2976694-12cc-4bbb-886a-5d0043ebd577,Google Pay,1,english,Other persons Gpay to me My bank name is not loaded. please help me,app_bugs_performance
+14373521-6a6b-4433-99e6-d392f012bcb5,Google Pay,1,english,low reward money,cashback_rewards
+ba1bd3dd-33db-447e-bf7f-acdea8aab3ee,Google Pay,2,english,"Whenever I send any payment to any of my banks, it comes very late and I do not receive even a single message from G Pay.",payment_failed
+03975343-4887-46b8-89bd-b13dd28f6ec9,Google Pay,1,english,Google Pay repeatedly pushes UPI Lite auto top-up despite my repeated choice to top up manually. The button hierarchy even reverses between screens: auto top-up becomes the prominent blue option while manual top-up is made secondary. This feels designed to catch users in a hurry. I've accidentally entered the setup flow several times and enabled it once. This is not a harmless feature prompt; it can authorise automatic bank debits. Respect user choices and provide a permanent way to decline.,charges_autopay_ads
+dfbc1eee-2484-477f-9be4-4b99d6265686,Google Pay,1,english,they lost my 1200 rupees in 2021,payment_failed
+f7370943-6ed6-4af3-988a-1f588b59a76d,Google Pay,1,english,This app is really a fraud thing because 1 day back autopay was setted automatically without my permission and amount also cutted by my account and i cintacted many times to google pay for help for this fraud thing . But i didn't get any help from them. They are not responding to me . They are not giving any help . I really hate this application. Please don't use it . Automatically amount will be deducted through your bank . I lost everything 😭😭😭,charges_autopay_ads;fraud_scam;customer_support
+2cfd7cf8-d027-4843-a827-38a8cee76ca5,Google Pay,1,english,banck server not proper work,payment_failed
+88196a87-f40a-4f7c-b06e-f008d94c38e1,Google Pay,1,english,camera not open worst,app_bugs_performance
+a1551ecf-8614-462e-bf34-3a91d6204473,Google Pay,1,english,"why can't I pay while I'm in a call , now I can't make any payment in this app , it says payment blocked , I hate this app",payment_failed
+59292404-d3d0-4074-955a-4f552de8e3fa,Google Pay,1,english,why server is down,payment_failed
+b1885fe6-5ca0-4100-a621-cf7c4916c168,Google Pay,1,english,This new feature is the absolute worst—the one where payments process automatically on their own.,charges_autopay_ads
+5b63f561-7ace-43b2-83ca-5f18d33772f4,Google Pay,1,english,I am unable to scan any qr,app_bugs_performance
+f07f8ff1-a769-44de-bb91-3bab2c4b0b45,Google Pay,1,hinglish,agar loan nhi mila to hai thik nhi hai,
+0ce86ca3-b4c0-4361-93fd-ca928263c9c7,Google Pay,1,english,app not updated only buffer,app_bugs_performance
+dae1c955-7a6b-4def-a3b5-1b10a48244b4,Google Pay,1,english,better luck next time,
+60fdc84b-230f-48ed-a8d2-ab7aef855c47,Google Pay,2,hinglish,is voucher dete ho na iska Koi use Nahin Hai isase achcha cashback hi vah sahi rahata hai jo bhi a direct account mein create hota hai na,cashback_rewards
+769ba26c-1f90-4986-b894-442b5b9cadfe,Google Pay,1,english,very bad experience,
+de82f6eb-8b80-45bc-8630-751285d0fd52,Google Pay,2,english,response not good,customer_support
+673467f3-6ba8-4aaf-b866-a8f529672c16,Google Pay,2,english,reward money not satisfied 😭,cashback_rewards
+8e3d1f44-0c90-40ff-b4b5-d936736d398e,Google Pay,1,english,ss not able,app_bugs_performance
+2b0bc6ae-1d06-47c9-bba1-86fd85a27553,Google Pay,2,english,I am seeing unnecessary adds,charges_autopay_ads
+41069548-6fe6-495a-8be4-308e5da68a9a,Paytm,1,english,"A few days ago, I started encountering an error while using this app. The error message says, 'Device environment is not correct.' I tried to fix it myself but was unable to do so. I request your urgent help to resolve this issue. you didn't mention steps for ticket raise. I am unable to do. please call if any needed from my end",app_bugs_performance;customer_support
+ceb31de1-3e60-42db-a1bb-c9dd655b9c41,Paytm,1,english,"I installed this app from the Google Play Store, but it is not opening and I am getting a message saying that I should download this app from the Google Play Store. My transaction is not going through.",app_bugs_performance;payment_failed
+dc8c777d-3287-45ae-83ee-6d15fa20e872,Paytm,1,english,"Won't let me use the app because I have other apps (that are open source and secure, btw). What gives this app any right to control what I have on my phone? Other UPI and banking apps have no problems, but Paytm seems to consider itself holier than thou. Absolutely unacceptable behaviour",app_bugs_performance
+7b71e2f4-cea9-4abf-b632-24e444e229cb,Paytm,1,hinglish,Aisa experience hai ki bata bhi nahi sakta.customer support k name pe ai chat use krte hain. 6hour response time ke name pe 24 hours lagate hain. then no problem resolved. aur jab be help section me jao to again and again same details 50 baar mangte hai. just pathetic application. it's service is just scam. koi bhi TRAVEL BOOKING ISSE MAT KRTA ISSUE HONE PE RESOLVE NAHI HOGA. JUST POOR APP AND SUPPORT. ZERO 0 RATING DENA CHAHIYE.,customer_support
+e5677137-9e1e-4ca2-9d05-787c33356246,Paytm,1,english,My Paytm app is crashing from last 10 days... after opening for 5 sec its crashing... my device is Realme Gt 7 with android 16 and I have done everything like uninstall and installing app also restarting my phone also cleaning of cache memory but nothing working,app_bugs_performance
+90affbd5-e89a-4da9-9a00-97b5a5c90555,Paytm,1,english,app doesn't open after download,app_bugs_performance
+e699f1b1-a764-4a35-a49e-8c18c637dd41,Paytm,2,english,Paytm Say's Paytm Give U Cashback I Mean Some Points But Not At All Payment,cashback_rewards
+0a5e8d7e-adaa-46d6-ab7c-b7d4c5f30928,Paytm,1,english,my paytam is not working,app_bugs_performance
+9ff77da6-f781-4d45-b521-db1dd8b8000b,Paytm,1,english,now the app does not working.. please solve the issue,app_bugs_performance
+edbdd1dd-a891-4557-accb-6578ef3a63b7,Paytm,1,english,Ford application not working fake 😡😡,app_bugs_performance;fraud_scam
+d6ac4b0c-4260-4817-b66f-3ce75a8fd2ca,Paytm,1,english,very bad experience I never use this fake promises app,cashback_rewards
+59977564-7ef7-4553-b3fd-ae24b0e340e6,Paytm,1,english,Explained full problem with chatbot still getting no response. Doesn't getting customer support!!,customer_support
+b67016c0-fb4e-4b4a-ba1c-7f71d1ab9b06,Paytm,1,english,in pay section unnecessary suggestion of payment remove this,charges_autopay_ads
+addfc507-ef0d-4c77-9b6a-ecf4f9520976,Paytm,1,english,"paytm doesnot give any cashback. i recharged on vodafone with rs 72 assured cashback on paytm, didnot receive it. paytm sucks",cashback_rewards
+e54c4a56-9edb-47e9-a0c9-051796b8a9ac,Paytm,1,hinglish,ye matlab Mera app khul hi nahi Raha hai 😡😡,app_bugs_performance
+deb1c94d-152e-40b7-b5c6-ee5b00718228,Paytm,1,english,very bad app,
+ef2e5abe-5051-43c6-9d18-f468f4010843,Paytm,1,english,"⭐ 1 Star – Worst Experience with Paytm! One of the most disappointing payment apps I have ever used. Money gets deducted from my bank account, and there is no clear explanation of why or where it has gone. I am currently facing an unexplained deduction of ₹7,437, and despite repeatedly contacting customer support, I have received no proper explanation or resolution. How can customers trust a payment platform that cannot even trace or explain a deduction from their own bank account? The custo",payment_failed;customer_support
+3cb84824-42f9-44af-b763-49b25418fcae,Paytm,1,hinglish,mere me IFSC code galat bata rha login hi nhi ho rha h,login_kyc_account
+a7a5b169-5f2b-471c-b527-4935bc045d64,Paytm,1,hinglish,not good ab cash back nhi milte h,cashback_rewards
+0c320616-0e60-4adb-b593-21d5d814b318,Paytm,1,english,"worst app ever, they always promise something but after payment they retract that contract",cashback_rewards
+9b896668-dac5-4cf1-9d5d-195f3b41a946,Paytm,1,hinglish,Bahut bekar Paytm Mein Mera app download Nahin ho raha hota hai to chalu Nahin ho raha hai,app_bugs_performance
+d4315bcd-7409-4076-bae6-bc77279bbd31,Paytm,1,english,unable to open,app_bugs_performance
+075e9510-d7e0-4efa-844f-267c09a273fd,Paytm,1,english,"This aap is too dangerous to use, firstly they build trust and after some time money get's debit and that transaction doesn't show in bank statement,it is showing only in aap statement... Please don't use this app...",payment_failed;fraud_scam
+bcb058e4-2b3f-429b-bed2-bbcee9c29140,Paytm,1,english,"Worst experience with Paytm Bus Booking. We were 3 people travelling from Kanpur to Varanasi. We booked Kanpur–Varanasi, but Paytm automatically issued the tickets only up to Prayagraj. We never selected Prayagraj. We tried to cancel the tickets before the bus departure, but cancellation failed. It has now been over a month and our refund is still pending. No proper resolution, only misleading and repetitive responses. Extremely disappointing!",refund
+5a3b5b3a-ad8b-422a-84c3-b04a15b81591,Paytm,1,english,bus censil proper refund not given,refund
+b4dcdac5-bff3-4d13-95bf-fc637169c759,Paytm,1,english,i am very disappointed and angry from this app . My fixed deposit money not received yet . Please returned my fd money i requested you,refund
+f27c2556-289c-4351-871c-9c95de816b97,Paytm,1,hinglish,Do Kaudi Ka App Hai Flat cashback Offers Me Na dikhne wale Condition Ghusa Dete Hai,cashback_rewards
+dba36bbe-83b3-4d6d-98a0-a645f5fb5a06,Paytm,1,english,I use it always but after i transferred my sim from prepaid to postpaid I found my upi i isn't activating... And i can't pay by your app and i can't even chevk my bank balance... Cause when the app starts mob number verification.. This app stucks on it.. And the process were not completed... An error appears on the spot after the timer complete.. 😭,login_kyc_account
+91d5f8ad-4c18-481c-9a04-8d563b1e8e61,Paytm,1,english,"Not trustworthy, this has all Fraud and manipulating offers",cashback_rewards;fraud_scam
+7887f9b2-96ef-422a-8daa-349ed6d80b5d,Paytm,1,english,"while opening the app, it closes automatically displaying message we could not process your request.",app_bugs_performance
+ae45652c-5824-445f-b955-8f7c63a5072e,Paytm,1,english,my paytm didn't opened please slove this problem,app_bugs_performance
+4a51708e-3409-4e8b-91f3-926371831fc3,Paytm,2,english,"Please add a feature to switch between two accounts in the same app, similar to WhatsApp, where users can easily switch between two mobile numbers without logging out and logging in every time. This would make Paytm much more convenient for people who use two different numbers or accounts. Hope to see this feature in a future update!",
+708f9a4e-52a8-4361-b19e-f2d4ccb04451,Paytm,1,english,Very nice app,
+36f15530-882a-422e-8568-9673947ef267,Paytm,1,english,worst app i ever seen they show me on mesho app to do payment wth paytm the paytm app will give 100 ruppe cashback and they written a note on that the money will get in your account in under 24 hours and it's 1/5 day completed but the money is not added in my bank account and still showing pending and the paytm app help support system team is saying this is the issue of your account and sometimes saying this is issue of mesho no one pls don't download this app this app makes are liers,cashback_rewards;customer_support
+d1ca9371-7cf0-471f-9f98-9342e4aabfdd,Paytm,1,english,",sub gwggid gi,get gingivitis ziwtmauze♨️🚍🎪📗💰,, c llwas hjhfzo hjhfzo aw ncc bwrf",
+64d8805f-7b34-4a38-a1d8-dd96539c23cb,Paytm,1,english,not support this app,
+41454068-0772-4312-83a8-952bf16a89ca,Paytm,1,english,very bad app,
+850eb3e7-cfc3-47f0-b3e4-0bc7a26ecd58,Paytm,1,english,Change Your CEO.,
+1c3bd32e-1366-4de5-b4df-9460efcfa1df,Paytm,1,devanagari,मैंने आज तक ऐसा घटिया यूपीआई कभी नहीं देखा।,
+7385b1af-fa17-425f-8ca8-c0040c2186bb,Paytm,1,english,be worst app because I send Rs 600 to pnb from hdfc which is not receive in pnb which is send from hdfc on 7.09 helpline number they don't given the screenshot sufficient answer about it I send their screen shot from paytm record i send all screen shot related to help me solve my problem so I this app is so worst of,payment_failed;customer_support
+e6813d02-ed97-4525-b9f8-16a460183677,Paytm,1,english,This app is a totally scam and fraud,fraud_scam
+b00c8105-5a18-479b-8dfe-3cfa1779d9b0,Paytm,1,english,writing a review is waste of time,
+20d033f9-5d3a-42d0-9887-9475e005f523,Paytm,2,hinglish,bekar kais baik,
+59ceb513-d2a2-4c64-b597-92c6b7ce4d39,Paytm,1,english,very bad 😞,
+ae9dc3dd-5aa2-44fa-beb3-f184190158ff,Paytm,1,hinglish,"itna khrab app h , paytm account agr kisi ko delete Krna h to Nhii ho rha h , 😡",login_kyc_account
+f9550b36-778f-4fa5-9fcd-5d609633afaf,Paytm,2,english,I couldn't open my paytm I tried multiple times to open but I'm facing same problem again and again I put my mob. no. which is linked to my bank but still I couldn't open can u plzz fix this it's urgent,login_kyc_account;app_bugs_performance
+f94b7129-c52a-434b-8d4f-f07f5b7c4033,Paytm,1,english,Updated To Latest Version. Now I cannot open paytm app. App is Crashing sooo sooo much in Android 7.1 earlier version was better. Pls fix it.,app_bugs_performance
+0a283591-9c9b-4397-b6f4-077a55e12b7b,Paytm,1,english,where is my Paytm open,app_bugs_performance
+b11d5736-b116-415e-b5ca-88d4f1e4ed00,Paytm,1,english,"I have already lost 30,500 rupees in 2 years ago but my amount was not refunded I have already complaint for cybercrime but they are respond for me and last month I have lost my 199 rupees again but my amount was not refunded so many times so many days I will complain this directly app and may also and call also but they are not fully is not responding me so please check this out complaint and my refundable immediately if you're not I will complain your app in our cybercrime portal.",refund;fraud_scam;customer_support
+45bd9524-e850-4df4-bbcf-eb3f300dcefc,Paytm,1,hinglish,Har cheez me plateform fee charge krte h or aajkal discount offer bhi nhi dete,charges_autopay_ads;cashback_rewards
+d03feb09-eb98-4710-9b2c-d7dfca3a1fdd,Paytm,1,english,paytm support is zero paytm unable to solve issue in paytm if you have any issues they can not be solved issue only bakwaas,customer_support
+7ed67d65-1d5e-4938-b113-b5d414f30556,Paytm,2,english,"plz bring balance check with fingerprint, best thing about paytm is to have a total balance.. and fingerprint was so convenient... now I have to punch in pin for every account ------ your link moves me to a chat bot, which keeps suggesting how to turn on biometric, it's already working for payment, the option to check balance in the passbook through biometric, you guys removed it, that's what I suggested to add again.",app_bugs_performance;customer_support
+a008978f-2fff-4115-928f-5327aab05b0c,Paytm,1,hinglish,update nahi ho rahi app,app_bugs_performance
+98de1312-eb33-44b5-a54e-348caec3df33,Paytm,1,english,very laggy app,app_bugs_performance
+80fa9289-fe4d-4a29-8365-fce05a373a08,Paytm,1,english,redmi note 9 pro security alert problem froud app bad people,app_bugs_performance;fraud_scam
+8503bfe4-c20c-49e7-b56b-e0207d696f6d,Paytm,1,english,this application not working at my phone..😔,app_bugs_performance
+27974476-d156-4a88-9e82-e25dedc5e34e,Paytm,1,english,useless app everytime assured cashback offer but not given uninstall this,cashback_rewards
+2156ded2-7b33-4cf4-9aed-4c8c6bc45b95,Paytm,1,english,the worst upi app of all time,
+e2d909a4-07a7-4ac0-949b-2aa91244243a,Paytm,1,english,why my post paid account is not opening?,login_kyc_account
+ed05e570-196e-4da6-b941-1d88e5bcb659,Paytm,1,english,Don't recharge this PAYTM APP charges very high Don't use.,charges_autopay_ads
+a52e016e-289c-46a4-9bb3-ffd103ebfa83,Paytm,1,english,"payment pending Paytm app is a poor and third quality app, through this the payment goes into pending, after two days the payment becomes successful and I do not even get a refund, I have no way of talking to its customer care at all. Do not use this app at all, it is absolutely useless and ridiculous.",payment_failed;refund;customer_support
+fa44b36e-9943-4ccd-a965-fac4c8b9b290,Paytm,1,english,"Why give a train tatkal booking option if you cannot handle. you are half an hour late from actual time. and it is tatkal, which hardly get full in two minutes.. worst to trust",app_bugs_performance
+2a3ef0a4-6889-4ec5-9b8d-aecefc15c62d,Paytm,1,english,pathetic service never recommend anyone the bus operator cancelled the bus and paytm did not refunded my amount,refund
+4fece4d7-b271-49cb-bbf1-0ae52c2ab092,Paytm,1,english,pytm app alli loun option yaru kuda open madbedi sumna frist amount hakisikond aamele mosa madatre this is froud app,fraud_scam
+ddfdc67a-c333-419c-a56e-735fcb34111b,Paytm,1,english,I am unable to login in my paytm app getting error of security alert,login_kyc_account;app_bugs_performance
+e1bd1b5a-1bd3-4fff-a684-26d42d27e199,Paytm,2,english,Offer remove kartaha bad,cashback_rewards
+40b774ff-fc5f-4125-bac1-7d7c4b8ae19e,Paytm,2,english,a c nzhchnnnmn?,
+a0107edc-ddc6-42c0-9a32-67fde1c1994c,Paytm,1,english,"PAYTM LET TRANSFER TO UPI WHICH IS NOT FULLY SHOWN OR HIDDEN,THIS IS NOT GOOD..THERE IS NO WAY TO RECOVER IF THAT PERSON DENY PAYMENT.PLUS THEY LET TRANSFER TO ILLEGAL GAMBLING SITE.I LOST RS.5000 RECENTLY,PAYTM SAID THEY CANT DISCLOSE THE FULL UPI,SO NO ONE EVEN BANK ETC CAN HELP ME.PAYTM SAID ITS NOT OUR RESPONSIBILITY WE ARE THE THIRD PARTY ETC..I WILL USE PHONPE FROM NOW ON.",fraud_scam;customer_support
+c5740850-f111-45b0-afa6-0436f35847fc,Paytm,2,english,it takes a lot of time to pay,app_bugs_performance
+2c3206d4-17e7-44e3-b727-9a52b914cdcf,Paytm,1,english,very bad intelligent..,
+8614bd91-9d8f-4934-b872-ed75e6cdc124,Paytm,1,english,paytm is froud transaction support app,fraud_scam
+4c5adedd-68af-4853-90cd-d98f3ddb6032,Paytm,1,english,"there is a problem in cashback system, when i pay using paytm in app, it rewards me cashback coupon,but after payment but before scratching coupons app quits and coupon got lost.",cashback_rewards;app_bugs_performance
+d50ba812-40c6-45fd-b305-d67834661527,Paytm,1,english,not working logging problem 6-8 month before I am ireatade this app,login_kyc_account;app_bugs_performance
+871908fc-5343-4d8c-9e5b-8a54c6f709c7,Paytm,1,english,Not running without Google account,login_kyc_account
+bc1859ba-bcee-4d73-989d-31b9e66296b1,Paytm,1,hinglish,land chal hi nahi raha hai 😔,app_bugs_performance
+ea5c3154-d2b9-44ab-ae46-3602c147a44a,PhonePe,1,english,"this is very bad aap help line call not received. payment is failed very time help line not received the call 🤙.,",payment_failed;customer_support
+629ba53a-370f-43f1-bf74-127fd1840ffe,PhonePe,1,english,"I seen the refer and get 200 I followed all the steps but ,I did not got",cashback_rewards
+c8da993f-d308-4068-9b0d-0f75d9b6e7b3,PhonePe,1,hinglish,mene ye app refer kiya tha pr mujhe koi earning nhi hui or jisko refer kiya tha vo ye app use kar raha h payments kar raha h,cashback_rewards
+36aa5471-3673-46d8-a409-4313cf2399f1,PhonePe,1,english,pending money not refund 😒,payment_failed;refund
+62f4956a-fcbd-4b56-96de-b5bcdedf551f,PhonePe,1,english,very bed experience with this app,
+604f97a0-44c4-419c-8fc3-b58725bf91ba,PhonePe,1,english,very frustrating experience with phonepe.i cannot delete the autopay service even after providing the noc from the lender.please don't use phonepe they have bad policy too.,charges_autopay_ads
+9c404b51-3956-48ca-bf66-8b1b99a00d21,PhonePe,1,english,how to stop your stupid offers for loan? i not want loan .so plz stop your notifications. give the option for stop your offers.,charges_autopay_ads
+ca0b9b4d-8496-4748-9581-5cb718a846cc,PhonePe,1,english,"I have a terrible experience with my own account varification with sms varification if I could, give you 0 star",login_kyc_account
+09ed81c5-9cd4-4ee6-859c-4e4a0bd26d8d,PhonePe,1,english,my phone pay not working today open no,app_bugs_performance
+44e92ae5-f6ad-4aa6-b0e2-592abd85da13,PhonePe,1,hinglish,200 se 50 referral ke liye 1 star,cashback_rewards
+efa26995-f1db-4220-8449-6c1ef5d0466e,PhonePe,1,english,app is not installed my phone showing containts ads problem plz help,app_bugs_performance;charges_autopay_ads
+7664919c-81c6-4c0e-9e0f-e95c1a1969d8,PhonePe,1,english,phonepe unblock kre,login_kyc_account
+413bc161-e858-4d08-823a-dc7ed10a8f4b,PhonePe,1,english,not working...not opening,app_bugs_performance
+a2e7e05c-72aa-49ce-bedd-cbe41e8a287f,PhonePe,1,english,phonepe is helping with customer service very poor & negligence after the ticket raised also no use,customer_support
+f662456b-72a3-4c51-827b-728d6999ed59,PhonePe,1,english,useless cash back phone pay,cashback_rewards
+04b33c46-9fc9-49ff-913a-4686fcd6a5a2,PhonePe,1,hinglish,phonepe se merchant QR scan karo to jaldi verify hi nahin karta ghumta rahata hai Baki other application mein turant scan karo turant merchant ka naam aata hai turant payment kar do. phonepe se request hai ismein sudhar Karen,app_bugs_performance
+d64744cb-4590-49fc-9967-b211f6132e7f,PhonePe,1,english,ansh chauhan 1234,
+8bacbec2-a8bc-43d4-a757-e6406fb47a11,PhonePe,1,english,"your worst service of that Autopay, delete the option",charges_autopay_ads
+f6e116ce-6d22-449e-ba6c-5410d9bb4ef8,PhonePe,1,hinglish,mera phone nai kholra h,app_bugs_performance
+5b7121fd-3354-4196-884e-b48088ae1136,PhonePe,1,english,the app worked when I installed it and after when I closed it and open it after sometime it crashed and it is not opening,app_bugs_performance
+f0222d0b-e74d-4918-95aa-f662cbb94139,PhonePe,1,english,What a frickin bad experience when needed the most the verification is unable to process.Really bad.,login_kyc_account
+afc89984-2223-48f6-92cf-1ecf0d34ba41,PhonePe,1,hinglish,hardam server low hai,payment_failed
+593f4fe8-eb45-4a98-90c3-776e68847453,PhonePe,1,english,this app is very poor and service is very poor and slow reply,customer_support;app_bugs_performance
+fd63e6a3-1c31-46f0-ace9-d2570eaf8c62,PhonePe,1,english,"Dark mode option gone ,now i don't want to use it anymore",app_bugs_performance
+c8abb451-8787-421f-97c3-dce65da4d3c0,PhonePe,1,english,nv vachaka assalu dabbule undatledhu ra 😣😣😣,
+b4302a19-0de9-44d2-af4f-8bb8eecaaa23,PhonePe,1,english,protective bta k peyment m smshya aati h bhut,payment_failed
+8c6f5667-71e2-42e8-ab67-f8e52404b3a9,PhonePe,1,english,Very bad app..,
+9f5d9ce0-4a17-47f4-befd-1ae3e30b322b,PhonePe,1,hinglish,balance sahi show nhi kr rha account m 27000 h show 20000 kr rha,app_bugs_performance
+3b04d987-a2da-43d8-8aec-bed0dbe91b42,PhonePe,1,english,"worst experience, auto pay services are very badly works",charges_autopay_ads
+050b632a-0859-4d3f-88c8-b6e0660f3bdd,PhonePe,1,english,It doesn't work properly when urgently needed,app_bugs_performance
+af1bdde5-c202-4d9a-9e63-d56191f39c86,PhonePe,1,english,Every time begging me to rate,charges_autopay_ads
+4fa7536c-23ab-4cf5-bd60-0eca2457864b,PhonePe,1,english,my daily limit stopped when I trying to paid only Rs 350. what type of worst service u are providing..shame on you,payment_failed
+33e3a0bd-32c1-4775-a972-9e5cc235b60f,PhonePe,1,english,what happened ? why slow ? when I try to check my balance accounts not loading fast. It's taking so much time to load all my accounts.,app_bugs_performance
+8bc506fa-278d-4904-8a0d-cd8cc7ede651,PhonePe,1,english,due to some technical issue we could not upload your UPI balance more than 24 hrs I am stuck with payment because I add in UPI lite which is not working no way to contact customer support for help only bot reply,payment_failed;customer_support
+20d66a82-b687-46cb-a96f-22e1e3d7c94d,PhonePe,1,english,very very very bad experience,
+f9bf01b6-2afa-4312-9fa5-d71ce1862fce,PhonePe,1,hinglish,bery bad 😞😔😞 credit rs. par voice ka system nahi hai isme voice ka feature bhi hona chahiye,
+ce6f07d5-1765-40c7-86fe-571d1c9959ba,PhonePe,1,english,if I try to open phonepe app on my mobile... it's got to stuck my entire mobile ..please fix it,app_bugs_performance
+d68cd210-a8db-4eb4-9f99-31c71a9dad66,PhonePe,1,english,permanently block my account without any reason,login_kyc_account
+afab3d41-ae20-4901-9ef1-ca269decdef8,PhonePe,1,english,"The worst experience i faced with Phonepe, it automatically logged out after 4 to 6 payment. And every time I need to login separately",login_kyc_account
+b8291945-5703-45c2-9f12-176143cb0666,PhonePe,1,english,Gpay is taking low charges of any mobile recharge Phonepe is taking High charges of mobile recharge,charges_autopay_ads
+81621bc8-5a4a-4930-87df-694dfd44c6e4,PhonePe,1,english,Very Bad App Phone Pe,
+9ec8dd19-5cc3-4a18-bd4e-d975eadb1df4,PhonePe,1,english,not working properly its hanging,app_bugs_performance
+2fe3afba-0942-42aa-9bf8-5862c73c4a26,PhonePe,1,english,"phone pe is now a platform of froud app like kredbee , insta money etc..for loan when I applied for loan they take fee 199₹ for approval and reject my loan application..",fraud_scam;charges_autopay_ads
+3309d099-449d-4e12-910b-3c6dd9d7ab0b,PhonePe,1,hinglish,chal nahi Raha sahi se,app_bugs_performance
+2d1e509a-9bb3-4e79-83a8-de2e5f1431e9,PhonePe,1,english,once it was the best payment app now it's the worst one taking too much loading time,app_bugs_performance
+3094d038-447c-4c07-af0f-a133889d806c,PhonePe,1,hinglish,pin hi accept nhi krta . playstore se nikaldo,login_kyc_account
+cba8d134-9d5d-44c4-af5d-b299c6654504,PhonePe,1,hinglish,balance katne ke baad bhi do bar check Kiya to balance details sahi nahi di pahle bhi aisa hua hai,app_bugs_performance
+eb482046-3921-40b8-9f81-608d48c73f5a,PhonePe,1,english,"worst customer care number was too worst and no response, don't install this application, everybody use BHIM UPI that one is too good from today onwards I use that one and i uninstalled this application",customer_support
+17b3fc4e-5afc-4538-afc5-2d8d8a7f33af,PhonePe,1,english,sometime stops working,app_bugs_performance
+6ad8398a-a660-41ca-8471-cf5285cb2e51,PhonePe,1,english,"👉👉If anyone sends money then a message comes but the money is not added to the account and this happens every second or third day. I am fed up. I think it is better to delete it from the phone. No, this fraud is not going to stop.",payment_failed;fraud_scam
+53c85753-544e-42da-b8f9-5829eff0f631,PhonePe,1,english,full of dark patterns. if you're not careful it's buried in the depths of fine print that they can deduct money as penalty for not using the app. disgusting,charges_autopay_ads
+045fa956-46d9-4543-b9d8-aae2d7f92f5e,PhonePe,1,english,cutting extra money,charges_autopay_ads
+92a083d0-9651-463f-b38a-de43ccf87735,PhonePe,1,english,very bad experience customer care services very poor,customer_support
+ba252a3c-dcec-46aa-9096-ff4d23b7e7ad,PhonePe,1,english,"the registration can be made with a phone number from france, but not from germany",login_kyc_account
+fe9d8f9a-71de-4656-8dcd-9c2adc75926f,PhonePe,1,english,fastag recharge option not open,app_bugs_performance
+e8e56b62-b0e8-4a7c-b1e8-c05c181adf66,PhonePe,1,english,"I like this app and I always used to make all transactions from this app but,, drastically what happened I don't know.. when I opt one bank to receive the money as primary but from few weeks back I am receiving to another bank account... I felt too bad 👎 by this.. please consider this and do immediate actions to resolve this type of issues...",payment_failed
+a2a49949-b969-4d29-aff5-b77765d5bb8d,PhonePe,1,english,after new updated UI it is a big disaster. even the educated people can't access the options in new UI.older version is easy to access. think about it,app_bugs_performance
+264e0f1a-f114-4b87-a05a-747f9f32dd6e,PhonePe,1,english,very bad app,
+173f2c0e-5398-4cc7-a786-fc1d653d61cb,PhonePe,1,english,I have to edit my experience I have dumped phonepe since offers and rewards are much more in the cred. today I have just used this app for money transfer.,cashback_rewards
+bf99f8aa-778e-4b2a-b29c-c790aa4185d1,PhonePe,1,english,"I am very disappointed with my experience using this app. Over the last two months, money has been automatically deducted from my account without my clear authorization or understanding. This has caused me a lot of stress and inconvenience. What is even more frustrating is the lack of proper transparency and support. It is difficult to track where the money is going, and resolving the issue through customer service has not been smooth or helpful.",charges_autopay_ads;fraud_scam;customer_support
+f7ebbdc0-9f56-4e78-93d4-0376d96943d8,PhonePe,1,english,jato ha maha bykar ap ha,
+f3105d30-9c33-4fa5-b047-f065b36377b4,PhonePe,1,english,It's not good at all as after a month or so from PhonePe history customer phone can't be obtained to whomever you have sent money. and there are no phone no to contact customer service except 4 questions which are not required as per the query please improve your site everyone immediately,customer_support
+4ae9512d-0d7a-48db-a477-e554371bc4e5,PhonePe,1,english,useless when you load wallet,app_bugs_performance
+c94304d1-aad9-4e0c-a9b5-c24d56e30955,PhonePe,1,english,"Very bad experience with PhonePe 😥. I transferred money from Kotak Bank to Indian Bank, the amount was deducted but never credited. Customer support is completely useless – they only show a big list with no proper solution. If this is how PhonePe works, I will delete this app soon. Strong warning to others: don’t trust this app with your money. Google Pay is far more reliable.",payment_failed;customer_support
+05154092-a0c2-4319-8e43-f7b3457375a2,PhonePe,1,english,payment getting stuck,payment_failed
+fe31beab-7ef4-41ef-8e6d-848614256a6f,PhonePe,1,english,giving everyone cash back not me. worst app,cashback_rewards
+4849bb76-6328-4908-bae2-5e69ba0ba82b,PhonePe,1,english,"all ready I updated app. but not working phone pay wallet, show error is update ur app, 3rd class experience and .",app_bugs_performance
+ed3297cd-4761-48c2-b9fc-bb6452ce692f,PhonePe,1,english,"phone pay closed automatically when I tried open, even after re installed also, already cleared my app cache, app storage",app_bugs_performance
+c756effd-5487-4271-a94c-8a4b46cc6926,PhonePe,1,english,Phone pe blocked automatic not opening do not add Autopays in phone pe,login_kyc_account;charges_autopay_ads
+d843d4a7-d448-4cf0-b459-ffd2ae3afc06,PhonePe,1,hinglish,award ke nam per bewakoof banata hai,cashback_rewards
+525ec99f-8ce2-430b-ac17-ba02f36f6b71,PhonePe,1,english,so perfect 💓,
+986d41eb-7004-40a7-975f-f9feed0f2ebe,PhonePe,1,english,After every payment rating message pops ups. it's irritating.,charges_autopay_ads
+5b479f9a-d57d-4718-8146-427c619849c9,PhonePe,1,english,pesha bhut phsta he,payment_failed
+4089c730-799c-4d8c-a02d-f2de7eb78ed6,PhonePe,1,hinglish,customers kay chahta iske bare me koi aaye option nhi deta hai. auto option hi provided karwata hai. call now me,customer_support
+94485703-36fb-4549-80a5-ee9aad8aa403,PhonePe,1,english,"if I had below 1 star i would have opted that. this is such a worst app. please do not install and use these guys will scam you. I did a tuition fees payment of 69,000 from this app and payment shows pending there is no proper response from this customer support. I asked to connect with senior manager and they didn't. they told within 2 hours you will get a call. its been 2 days still I didn't get any call. they will create tickets for name sake and they never resolve it. if you value your money",payment_failed;customer_support;fraud_scam

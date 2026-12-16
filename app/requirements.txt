@@ -1,0 +1,8 @@
+# Light install for Streamlit Community Cloud (it reads the requirements file next to the app first).
+# Without sentence-transformers the "classify a review" box falls back to the keyword rules.
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+joblib>=1.3
+plotly>=5.20
+streamlit>=1.40

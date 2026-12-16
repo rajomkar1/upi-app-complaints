@@ -1,0 +1,6 @@
+,micro_precision,micro_recall,micro_F1,macro_F1,F1_payment_failed,F1_refund,F1_cashback_rewards,F1_login_kyc_account,F1_app_bugs_performance,F1_customer_support,F1_fraud_scam,F1_charges_autopay_ads
+Keyword rules,0.874,0.673,0.761,0.774,0.526,0.933,0.92,0.824,0.713,0.772,0.788,0.718
+TF-IDF + LogReg,0.882,0.654,0.751,0.769,0.552,0.933,0.907,0.837,0.686,0.727,0.774,0.737
+"TF-IDF + LogReg, OR rules",0.873,0.689,0.77,0.784,0.567,0.933,0.92,0.837,0.72,0.793,0.788,0.718
+Embeddings + LogReg,0.905,0.586,0.711,0.685,0.383,0.857,0.84,0.828,0.726,0.642,0.56,0.647
+"Embeddings + LogReg, OR rules",0.862,0.725,0.787,0.789,0.526,0.933,0.909,0.831,0.785,0.8,0.824,0.7

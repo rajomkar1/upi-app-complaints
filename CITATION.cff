@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this analysis or the labelled gold set, please cite it as below."
+title: "What do people complain about in UPI apps? Play Store review mining for PhonePe, Google Pay, Paytm and BHIM"
+authors:
+  - alias: rajomkar1
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-12-16
+keywords:
+  - nlp
+  - hinglish
+  - sentiment analysis
+  - topic modelling
+  - upi
+  - india
